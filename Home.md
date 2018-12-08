@@ -11,7 +11,7 @@ Next is showing the text box style.
 Now we have to create a menubar for our text editor so that we can set the saveAs, openfile etc buttons.
 `filemenu_add_command` directly do the function which we can write above. The all four function will do their work when you use menubar.
 `filemenu_add_separator()` shows the distance between the menubar options.
-Config command is used to display.
+Config command is used to display the menu content.
 
 http://effbot.org/tkinterbook/menu.htm
 The above link will show you TKinter widgets.
